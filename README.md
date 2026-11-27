@@ -1,18 +1,23 @@
-> **RETIRED — superseded by [hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt).**
-> hyprtk-bar (GTK4) is archived and read-only; it receives no further updates.
-> History is kept for reference.
+> **RETIRED — this repository is archived and read-only.**
+>
+> hyprtk-bar (GTK4) was retired on **2026-10-13**; the last release was
+> **0.4.10**. The desktop's bar is
+> **[hyprtk-bar-qt](https://github.com/hyprtk/hyprtk-bar-qt)** (Qt6/QML on
+> Quickshell) — see [its wiki](https://github.com/hyprtk/hyprtk-bar-qt/wiki).
+> Nothing in the suite installs this bar any more, and the pages below are kept
+> as a record of the GTK implementation.
 
 ## hyprtk-bar
 
-A modern, feature-complete taskbar for the Hyprland Wayland compositor, built
-with GTK4 and the layer-shell protocol. hyprtk-bar is the centerpiece of the
-hyprtk desktop: it hosts app launchers, workspaces, a task list, system
-monitoring, a system tray, quick settings and a built-in notification center —
-all themed live from your pywal16 palette.
+**hyprtk-bar was** a taskbar for the Hyprland Wayland compositor, built with
+GTK4 and the layer-shell protocol. It was the desktop's bar: it hosted app
+launchers, workspaces, a task list, system monitoring, a system tray, quick
+settings and a built-in notification center — all themed live from the pywal16
+palette.
 
 For the compositor's own options (keybinds, monitors, window and layer rules),
-the desktop pairs the bar with **HyprMod** — a native GTK4/libadwaita settings
-app.
+the desktop of the day paired the bar with **HyprMod** — a native
+GTK4/libadwaita settings app.
 
 ---
 
@@ -97,7 +102,11 @@ caveats.
 
 ## Installation
 
-Run the bundled installer:
+> **Do not install this.** The suite no longer provisions the GTK bar, the
+> package set it assumed (rofi, …) has left the desktop, and a second layer
+> shell bar fights hyprtk-bar-qt. What follows is history.
+
+The bar installed itself with the bundled installer:
 
 ```bash
 ./install.sh
